@@ -45,6 +45,7 @@ for(int i =0; i<nums.Length; i++)
     {
         result[0] = dic[target - nums[i]];
         result[1] = i;
+        break;
     }
     else
     {
